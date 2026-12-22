@@ -1,0 +1,9 @@
+Guitar Nylon — tonejs-instruments (nbrosowsky), distribuida por
+Makefully Studios en tonejs-instrument-guitar-nylon-mp3 1.1.1.
+https://github.com/nbrosowsky/tonejs-instruments
+https://github.com/Makefully-Studios/tonejs-instruments
+Licencia de las muestras: Creative Commons Atribución 3.0
+https://creativecommons.org/licenses/by/3.0/
+Selección para Bordona: se recortó el silencio inicial (26 ms)
+y se convirtieron las muestras a MP3 mono, 32 kHz, 80 kb/s.
+Se ajustó la afinación en A3, A5, C#4, C#5, D2, D3, E2, E5, G5 y G#2.

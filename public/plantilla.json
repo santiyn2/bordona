@@ -1,0 +1,90 @@
+{
+  "id": "ejemplo-en-mi-menor",
+  "title": "Dos compases en mi menor",
+  "composer": "Bordona",
+  "bpm": 96,
+  "timeSignature": "3/4",
+  "tuning": ["E2", "A2", "D3", "G3", "B3", "E4"],
+  "capo": 0,
+  "source": "json",
+  "measures": [
+    {
+      "index": 1,
+      "tempoLabel": "Andante",
+      "events": [
+        {
+          "id": "1a",
+          "beat": 0,
+          "duration": 1,
+          "velocity": 0.55,
+          "letRing": true,
+          "arpeggiated": true,
+          "notes": [
+            { "string": 6, "fret": 0, "finger": 0, "rightHand": "p" },
+            { "string": 3, "fret": 0, "finger": 0, "rightHand": "i" },
+            { "string": 2, "fret": 0, "finger": 0, "rightHand": "m" },
+            { "string": 1, "fret": 3, "finger": 3, "rightHand": "a", "stroke": "apoyando" }
+          ]
+        },
+        {
+          "id": "1b",
+          "beat": 1,
+          "duration": 0.5,
+          "notes": [{ "string": 1, "fret": 2, "technique": "pull" }]
+        },
+        {
+          "id": "1c",
+          "beat": 1.5,
+          "duration": 0.5,
+          "notes": [{ "string": 1, "fret": 3, "technique": "hammer" }]
+        },
+        {
+          "id": "1d",
+          "beat": 2,
+          "duration": 1,
+          "velocity": 0.85,
+          "accent": true,
+          "muteStrings": [6],
+          "strum": { "direction": "down", "spreadMs": 14 },
+          "barres": [{ "fret": 2, "fromString": 6, "toString": 1, "type": "full", "finger": 1 }],
+          "notes": [
+            { "string": 5, "fret": 2 },
+            { "string": 4, "fret": 4 },
+            { "string": 3, "fret": 2 },
+            { "string": 2, "fret": 4 },
+            { "string": 1, "fret": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "tempoBpm": 72,
+      "tempoLabel": "rit.",
+      "events": [
+        {
+          "id": "2a",
+          "beat": 0,
+          "duration": 1,
+          "notes": [
+            { "string": 6, "fret": 0, "rightHand": "p", "letRing": true },
+            { "string": 1, "fret": 2, "grace": true },
+            { "string": 1, "fret": 0, "technique": "pull" }
+          ]
+        },
+        {
+          "id": "2b",
+          "beat": 1,
+          "duration": 2,
+          "velocity": 0.38,
+          "fermata": true,
+          "letRing": true,
+          "notes": [
+            { "string": 2, "fret": 12, "technique": "harmonic" },
+            { "string": 1, "fret": 12, "technique": "harmonic" }
+          ]
+        }
+      ]
+    }
+  ]
+}

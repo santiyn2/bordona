@@ -1,0 +1,46 @@
+/* The legend shares the toolbar to leave the entire drawing area to the hands. */
+.guitar-panel { container: guitar / inline-size; padding-bottom: 6px; }
+.guitar-panel .panel-top { gap: 14px; padding-top: 0; }
+.guitar-panel .guitar-key {
+  display: flex; position: static; min-height: 0; gap: 12px; margin-right: auto;
+}
+.guitar-panel .finger-key { gap: 12px; }
+.guitar-panel .finger-key span { font-size: 11px; gap: 5px; }
+.guitar-panel .finger-key b { width: 16px; height: 16px; font-size: 10px; }
+.guitar-panel .ghost-toggle { font-size: 11.5px; margin: 0; }
+.guitar-panel .ghost-toggle::before { left: -3px; }
+.guitar-panel .hand-controls { display:flex; align-items:center; margin-left:auto; gap:14px; }
+.guitar-panel .hand-mode,.guitar-panel .labels-toggle { white-space: nowrap; font-size:12.5px; gap:7px; }
+.hand-mode svg, .labels-toggle b { color: var(--accent); }
+.labels-toggle b { font: 600 12px var(--font-mono); border:1px solid #977148; padding:1px 3px; border-radius:4px }
+.studio-camera { overflow:hidden; border-radius:8px; background:#090a0c; }
+.studio-camera canvas,.finger-labels {position:absolute;inset:0;width:100%;height:100%}
+.finger-labels { pointer-events:none; }
+.finger-labels span { position:absolute; color:#e8dcca; text-shadow:0 1px 3px black; font:550 11px var(--font-mono); }
+.finger-labels span:nth-child(n+20) { font-size:12px;background:#251814dd;color:white;border-radius:5px;padding:1px 4px; }
+.guitar-panel .instant .moving-neck { transition:none }
+@container guitar (max-width: 1220px) {
+  .guitar-panel .finger-key span { font-size: 0; gap: 0; }
+  .guitar-panel .finger-key { gap: 6px; }
+}
+@container guitar (max-width: 940px) {
+  .guitar-panel .ghost-toggle span { display: none; }
+  .guitar-panel .panel-top { gap: 9px; }
+}
+@container guitar (max-width: 805px) {
+  .guitar-panel .finger-key, .guitar-panel .ghost-toggle::before { display: none; }
+  .guitar-panel .hand-controls { gap: 5px; }
+  .guitar-panel .hand-mode, .guitar-panel .view-selector { font-size: 11.5px; }
+}
+.guitar-panel .instant .strum-arrow { animation: none; }
+@media (min-width: 761px) and (min-height: 761px) {
+  .guitar-panel .panel-top { min-height: clamp(43px,4.85dvh,55px); }
+}
+@container guitar (max-width: 665px) {
+  .guitar-panel .panel-top { gap: 5px; padding-block: 3px; }
+  .guitar-panel .hand-controls + .popover-anchor { border: none; padding-left: 0; }
+  .guitar-panel .ghost-toggle { min-width: 26px; padding: 0; }
+  .guitar-panel .hand-mode, .guitar-panel .view-selector { padding: 0; gap: 3px; }
+  .guitar-panel .hand-mode span, .guitar-panel .labels-toggle span, .guitar-panel .view-selector span { display: none; }
+  .guitar-panel .hand-mode svg:first-child, .guitar-panel .view-selector svg:first-child { display: block; }
+}
